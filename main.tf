@@ -91,3 +91,4 @@ output "Jenkins-UI" {
 output "Jenkins-Credentials" {
 	value =  "Username: admin / Password: admin123 \n"
 }
+
